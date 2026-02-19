@@ -1,0 +1,59 @@
+# Byte-compiled / optimized / DLL files
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Virtual environments
+.venv/
+venv/
+ENV/
+env/
+
+# Jupyter Notebook checkpoints
+.ipynb_checkpoints/
+
+# IDE
+.idea/
+.vscode/
+*.swp
+*.swo
+
+# Environment variables
+.env
+.env.local
+
+# OS generated files
+.DS_Store
+.DS_Store?
+Thumbs.db
+
+# Data files (keep structure, ignore large files)
+data/processed/
+data/raw/job_descriptions.csv
+*.parquet
+*.pickle
+*.pkl
+
+# Model artifacts
+models/
+*.joblib
+*.h5
+
+# Logs
+logs/
+*.log
+
+# Temporary files
+tmp/
+temp/
+*.tmp
+
+# Outputs / cache
+outputs/
+
+# Claude Code
+.claude/
+
+# API keys
+secrets/
+credentials/

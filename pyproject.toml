@@ -1,0 +1,25 @@
+[build-system]
+requires = ["setuptools>=61.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "houses-price-nlp-prediction"
+version = "0.1.0"
+description = "House price prediction comparing hybrid and unified NLP strategies"
+requires-python = ">=3.10"
+dependencies = [
+    "pandas",
+    "scikit-learn",
+    "numpy",
+    "openai>=1.0.0",
+    "python-dotenv",
+    "tqdm",
+]
+
+[project.optional-dependencies]
+dev = [
+    "ipykernel",
+    "jupyterlab",
+    "matplotlib",
+    "seaborn",
+]
