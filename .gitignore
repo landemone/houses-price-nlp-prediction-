@@ -51,8 +51,10 @@ temp/
 # Outputs / cache
 outputs/
 
-# Claude Code
-.claude/
+# Claude Code — share the Agent Development Kit (skills/agents/hooks/commands)
+# but keep user-local overrides out of the repo.
+.claude/settings.local.json
+.claude/.cache/
 
 # API keys
 secrets/

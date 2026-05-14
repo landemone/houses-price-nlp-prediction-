@@ -1,0 +1,41 @@
+{
+  "name": "nlp-pipeline",
+  "version": "0.1.0",
+  "description": "Agent capabilities for the houses-price-nlp-prediction project: skills, subagents, hooks, and slash commands that turn Claude Code into a domain-aware collaborator for Hybrid vs Unified NLP experimentation.",
+  "author": {
+    "name": "Sergio Landin",
+    "url": "https://github.com/landemone/houses-price-nlp-prediction-"
+  },
+  "license": "MIT",
+  "homepage": "https://github.com/landemone/houses-price-nlp-prediction-",
+  "keywords": ["nlp", "embeddings", "openai", "scikit-learn", "houses", "salary"],
+  "components": {
+    "skills": [
+      "../../.claude/skills/dataset-eda",
+      "../../.claude/skills/prose-prompt-tuning",
+      "../../.claude/skills/embedding-cache",
+      "../../.claude/skills/strategy-compare"
+    ],
+    "agents": [
+      "../../.claude/agents/data-explorer.md",
+      "../../.claude/agents/ml-evaluator.md",
+      "../../.claude/agents/prompt-engineer.md",
+      "../../.claude/agents/notebook-reviewer.md",
+      "../../.claude/agents/pipeline-explorer.md"
+    ],
+    "commands": [
+      "../../.claude/commands/run-pipeline.md",
+      "../../.claude/commands/compare-strategies.md",
+      "../../.claude/commands/cache-stats.md",
+      "../../.claude/commands/eda.md"
+    ],
+    "hooks": "../../.claude/settings.json"
+  },
+  "requires": {
+    "claude-code": ">=1.0.0",
+    "python": ">=3.10"
+  },
+  "install": {
+    "post_install_message": "Plugin installed. Try `/run-pipeline hybrid --no-llm` or `/eda jobs` to verify."
+  }
+}
